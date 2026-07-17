@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MRG - Legacy</title>
+    <link rel="icon" type="image/png" href="assets/logo.png">
+
+
+    <link rel="stylesheet" href="legacy.css">
+    <!-- <script src="script.js" defer></script> -->
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Luxurious+Script&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playwrite+BE+VLG:wght@100..400&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+
+    
+    <div class="logo">
+        <img src="assets/logo.png">
+    </div>
+
+    <button class="menu-toggle" aria-label="Open Menu">
+    ☰
+    </button>
+
+    <div class="top-links">
+    <a href="index.html">Home</a>
+   <a href="index.html#collection">View Collection</a>
+
+    <a href="https://instagram.com/mrg_perfume8"
+       target="_blank">
+        Instagram
+    </a>
+
+    <a href="https://wa.me/962781347964">
+        WhatsApp
+    </a>
+
+    </div>
+
+
+    <section class="about-perfume">
+
+    <div class="about-image">
+
+        <img src="Legacy/legacy3.png" alt="Legacy Perfume">
+
+    </div>
+
+    <div class="about-content">
+
+        <span class="label">
+    Eau de Parfum, For Men
+</span>
+
+<h1>Legacy</h1>
+
+<div class="line"></div>
+
+<p class="description">
+
+    Legacy captures the confidence of modern
+    masculinity with a vibrant burst of Calabrian
+    lemon, bergamot, and Sicilian orange. A rich
+    fruity heart unfolds into warm Madagascar
+    vanilla, amber, and white musk, creating a
+    luxurious scent that leaves an unforgettable
+    impression wherever you go. Fresh, refined,
+    and crafted for the man who creates his own
+    legacy.
+
+</p>
+
+<div class="gift-box">
+
+    <h3>Included with Every Bottle</h3>
+
+    <p>
+
+        Every 100 ml bottle of Imperial includes a
+        complimentary <strong>5 ml Travel Edition</strong>
+        in the same fragrance,<br> concentration, and color—
+        perfect for business trips, evenings out, or
+        keeping your signature scent within reach.
+
+    </p>
+
+</div>
+
+<a href="https://wa.me/962781347964" class="cta">
+
+    Order via WhatsApp
+
+</a>
+
+        </div>
+
+       
+
+    </div>
+
+</section>
+
+<script>
+    const menuButton = document.querySelector(".menu-toggle");
+const menu = document.querySelector(".top-links");
+
+menuButton.addEventListener("click", () => {
+    menu.classList.toggle("active");
+});
+
+document.querySelectorAll(".top-links a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        menu.classList.remove("active");
+
+    });
+
+});
+
+</script>
+</body>
+</html>

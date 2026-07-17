@@ -1,0 +1,617 @@
+html,
+body{
+    width:100%;
+    min-height:100vh;
+    overflow-x:hidden;
+    margin:0;
+
+    background-image:url("Legacy/legacy2-wide.png");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+    background:rgba(0,0,0,0.9);
+
+    
+}
+
+
+
+body::before{
+    content:"";
+
+    position:fixed;
+    inset:0;
+
+    background:url("Legacy/legacy2-wide.png") center center / cover no-repeat;
+
+    z-index:-1;
+}
+
+.logo{
+    position: fixed;
+
+    top: 40px;
+    left:5%;
+
+    transform:translateX(-50%);
+
+    z-index:100;
+}
+
+.logo img{
+    width: 180px;
+    display: block;
+}
+
+
+
+.top-links{
+
+    position:fixed;
+
+    top:45px;
+    right:70px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:45px;
+
+    z-index:100;
+
+}
+
+.top-links a{
+
+    position:relative;
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:.9rem;
+
+    font-weight:500;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    transition:.4s ease;
+
+}
+
+.top-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    bottom:-8px;
+
+    width:0;
+
+    height:1px;
+
+    background:#8caed4;
+
+    transition:.4s ease;
+
+}
+
+.top-links a:hover{
+
+    color:#8caed4;
+
+}
+
+.top-links a:hover::after{
+
+    width:100%;
+
+}
+
+
+.about-perfume{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:0 8%;
+
+    gap:120px;
+
+}
+
+.about-image{
+
+    width:45%;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.about-image img{
+
+    width:100%;
+
+    max-width:650px;
+
+    animation:float 6s ease-in-out infinite;
+
+    filter:drop-shadow(0 30px 50px rgba(0,0,0,.45));
+    z-index:101;
+
+}
+
+.about-content{
+
+    width:60%;
+    color:white;
+    margin-top:50px;
+
+
+}
+
+.label{
+
+    color:#8caed4;
+
+    letter-spacing:5px;
+
+    text-transform:uppercase;
+
+    font-size:.9rem;
+
+}
+
+.about-content h1{
+
+    font-size:6rem;
+
+    margin:20px 0;
+
+    color:white;
+
+}
+
+.line{
+
+    width:120px;
+
+    height:2px;
+
+    background:#8caed4;
+
+    margin-bottom:40px;
+
+}
+
+.description{
+
+    font-family:system-ui,sans-serif;
+
+    font-size:1.25rem;
+
+    line-height:2;
+
+    color:#d0d0d0;
+
+    max-width:550px;
+
+}
+
+.gift-box{
+
+    margin-top:50px;
+
+    padding:35px;
+
+    border:1px solid #8caed4;
+
+    border-radius:22px;
+
+    background:rgba(255, 255, 255, 0.031);
+
+    backdrop-filter:blur(14px);
+
+}
+
+.gift-box h3{
+
+    color:#8caed4;
+
+    margin-bottom:18px;
+
+    letter-spacing:3px;
+
+}
+
+.gift-box p{
+
+    font-family:system-ui,sans-serif;
+
+    line-height:1.9;
+
+    color:#d8d8d8;
+
+}
+
+.cta{
+
+    display:inline-block;
+
+    margin-top:50px;
+
+    padding:18px 45px;
+
+    border:1px solid #8caed4;
+
+    color:white;
+
+    text-decoration:none;
+
+    letter-spacing:3px;
+
+    transition:.35s;
+
+}
+
+.cta:hover{
+
+    background:#8caed4;
+
+    color:black;
+
+}
+
+
+.menu-toggle{
+
+    display:none;
+
+    position:fixed;
+
+    top:35px;
+    right:25px;
+
+    z-index:1000;
+
+    background:none;
+    border:none;
+
+    color:white;
+
+    font-size:2rem;
+
+    cursor:pointer;
+
+}
+
+
+@keyframes float{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-14px);
+
+    }
+
+}
+
+/* =======================================================
+   TABLETS (1024px and below)
+======================================================= */
+
+@media (max-width:1024px){
+
+    /* .about-perfume{
+
+        gap:60px;
+        padding:120px 6% 60px;
+    } */
+
+    .about-perfume{
+    width:100%;
+    max-width:100%;
+    padding:170px 20px 40px;
+    box-sizing:border-box;
+}
+
+    .about-image{
+        width:42%;
+    }
+
+    .about-content{
+        width:58%;
+    }
+
+    .about-content h1{
+        font-size:4.5rem;
+    }
+
+    .description{
+        font-size:1.1rem;
+    }
+
+    .gift-box{
+        padding:28px;
+    }
+
+}
+
+
+/* =======================================================
+   PHONES & SMALL TABLETS (768px and below)
+======================================================= */
+
+@media (max-width:768px){
+
+    body::before{
+
+        background:
+            url("Legacy/legacy2-phone.png")
+            center center / cover
+            no-repeat;
+    }
+
+    .logo{
+
+        left:50%;
+        top:20px;
+
+        transform:translateX(-50%);
+    }
+
+    .logo img{
+
+        width:110px;
+    }
+
+    .top-links{
+
+        width:100%;
+
+        top:110px;
+        right:0;
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+
+        gap:18px;
+
+        padding:0 20px;
+    }
+
+    .top-links a{
+
+        font-size:.75rem;
+
+        letter-spacing:1px;
+    }
+
+    .about-perfume{
+
+        flex-direction:column;
+
+        justify-content:center;
+
+        text-align:center;
+
+        gap:30px;
+
+        padding:180px 25px 60px;
+    }
+
+    .about-image{
+
+        width:100%;
+    }
+
+    .about-image img{
+
+        width:75%;
+
+        max-width:340px;
+    }
+
+    .about-content{
+
+        width:100%;
+
+        margin-top:0;
+    }
+
+    .label{
+
+        letter-spacing:3px;
+
+        font-size:.75rem;
+    }
+
+    .about-content h1{
+
+        font-size:3.5rem;
+    }
+
+    .line{
+
+        margin:25px auto 35px;
+    }
+
+    .description{
+
+        max-width:100%;
+
+        font-size:1rem;
+
+        line-height:1.8;
+    }
+
+    .gift-box{
+
+        margin-top:35px;
+
+        padding:22px;
+    }
+
+    .gift-box h3{
+
+        font-size:1.1rem;
+    }
+
+    .gift-box p{
+
+        font-size:.95rem;
+        line-height:1.8;
+    }
+
+    .gift-box br{
+
+        display:none;
+    }
+
+    .cta{
+
+        margin-top:35px;
+
+        padding:16px 30px;
+
+        letter-spacing:2px;
+    }
+
+
+    .menu-toggle{
+
+    display:block;
+
+}
+
+.top-links{
+
+    position:fixed;
+
+    top:0;
+    right:-100%;
+
+    width:260px;
+    height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:35px;
+
+    background:rgba(0,0,0,.96);
+
+    backdrop-filter:blur(18px);
+
+    transition:right .4s ease;
+
+    z-index:999;
+
+}
+
+.top-links.active{
+
+    right:0;
+
+}
+
+.top-links a{
+
+    font-size:1rem;
+
+}
+
+
+
+
+}
+
+
+/* =======================================================
+   SMALL PHONES (480px and below)
+======================================================= */
+
+@media (max-width:480px){
+
+    .top-links{
+
+        gap:12px;
+    }
+
+    .top-links a{
+
+        font-size:.68rem;
+    }
+
+    .about-perfume{
+
+        padding:170px 18px 40px;
+    }
+
+    .about-image img{
+
+        width:90%;
+    }
+
+    .about-content h1{
+
+        font-size:2.8rem;
+    }
+
+    .description{
+
+        font-size:.95rem;
+    }
+
+    .gift-box{
+
+        padding:18px;
+    }
+
+    .gift-box h3{
+
+        font-size:1rem;
+    }
+
+    .gift-box p{
+
+        font-size:.9rem;
+    }
+
+    .cta{
+
+        width:100%;
+
+        text-align:center;
+
+        box-sizing:border-box;
+    }
+
+}

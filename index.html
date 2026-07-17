@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <title>Marque Royal Gentry</title>
+    
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Luxurious+Script&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playwrite+BE+VLG:wght@100..400&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+
+    <div id="loader">
+
+    <img src="assets/logo.png" alt="MRG Logo">
+
+    <h2>Marque Royal Gentry</h2>
+
+    <p>Preparing the Experience</p>
+
+    <div class="progress">
+
+        <div class="progress-bar"></div>
+
+    </div>
+
+    </div>
+
+
+    <div class="logo">
+        <img src="assets/logo.png">
+    </div>
+
+    <button class="menu-toggle" aria-label="Open Menu">
+    ☰
+    </button>
+
+    <div class="top-links">
+    <a href="#">Home</a>
+    <a href="#collection">View Collection</a>
+
+    <a href="https://instagram.com/mrg_perfume8"
+       target="_blank">
+        Instagram
+    </a>
+
+    <a href="https://wa.me/962781347964">
+        WhatsApp
+    </a>
+
+</div>
+
+    <canvas id="hero"></canvas>
+
+    <div class="overlay"></div>
+
+    <section class="hero">
+
+        <div class="hero-content">
+            
+            <h1>Marque</h1>
+            <h1>Royal</h1>
+            <h1>Gentry</h1>
+            
+            <p>Crafted for those who define elegance.</p>
+            
+           
+            
+        </div>
+    </section>
+
+    <section class="content" id="collection">
+
+    <h1 id="our-collection">Our Collection</h1>
+
+    <div class="collection-grid">
+
+        <a href="aura.html" class="card">
+
+            <img src="Aura/aura1.png" alt="Perfume 1">
+
+           <div class="card-info">
+
+                <h2>Aura</h2>
+
+                    <p>
+                         A luminous fragrance where citrus freshness
+                        meets warm amber and soft musk.
+                    </p>
+
+            </div>
+
+        </a>
+
+        <a href="imperial.html" class="card">
+
+            <img src="Imperial/imperial4.png" alt="Perfume 2">
+
+            <div class="card-info">
+
+                <h2>Imperial</h2>
+
+                <p>
+                 Bold woody notes blended with precious spices,
+                 crafted for confidence and prestige.
+                 </p>
+
+            </div>
+
+        </a>
+
+        <a href="legacy.html" class="card">
+
+            <img src="Legacy/legacy1.png" alt="Perfume 3">
+
+            <div class="card-info">
+
+                <h2>Legacy</h2>
+
+                <p>
+                    Rich leather and smoky oud balanced with
+                    refined floral accords for timeless elegance.
+                </p>
+
+            </div>
+
+        </a>
+
+        <a href="mirror.html" class="card">
+
+            <img src="Mirror/mirror1.png" alt="Perfume 4">
+
+            <div class="card-info">
+
+                 <h2>Mirror</h2>
+
+                 <p>
+                    Crisp bergamot and white musk reveal a clean,
+                    modern scent with effortless sophistication.
+                </p>
+
+            </div>
+
+        </a>
+
+    </div>
+
+</section>
+
+    <footer>
+
+    <img src="assets/logo.png" alt="MRG Logo">
+
+    <h2>Marque Royal Gentry</h2>
+
+    <p>Crafted for those who define elegance.</p>
+
+    <div class="footer-links">
+
+        <a href="#collection">Collection</a>
+
+        <a href="https://instagram.com/mrg_perfume8" target="_blank">
+            Instagram
+        </a>
+
+        <a href="https://wa.me/962781347964">
+            WhatsApp
+        </a>
+
+    </div>
+
+    <div class="footer-line"></div>
+
+    <small>
+        © 2026 Marque Royal Gentry. All Rights Reserved.
+    </small>
+
+</footer>
+
+    <script>
+        const menuButton = document.querySelector(".menu-toggle");
+const menu = document.querySelector(".top-links");
+
+menuButton.addEventListener("click", () => {
+    menu.classList.toggle("active");
+});
+
+document.querySelectorAll(".top-links a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        menu.classList.remove("active");
+
+    });
+
+});
+</script>
+
+</body>
+</html>
